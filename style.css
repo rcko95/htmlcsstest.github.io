@@ -1,0 +1,104 @@
+.attribution {
+  font-size: 11px;
+  text-align: center;
+  padding-top: 80px;
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+.titre {
+  font-family: 'PlaywriteUSModern';
+  font-weight: 900;
+}
+
+body {
+  background-color: #f3e5d8;
+  font-family: 'Outfit';
+}
+
+
+.container {
+  background-color: rgb(255, 255, 255);
+  max-width: 50%;
+  display: flex;
+  flex-flow: column nowrap;
+  align-content: center;
+  margin: 150px auto 0;
+  border-radius: 30px;
+  padding: 40px;
+}
+
+.prepa {
+  background-color: #fdecf794;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.container img {
+  max-width: 100%;
+  height: auto;
+  margin: 10px auto 0;
+  display: flex;
+  align-self: center;
+  border-radius: 20px;
+}
+
+
+h1 {
+  font-size: 50px;
+  margin-bottom: 0px;
+}
+
+h2 {
+  color: #7f4a38;
+  font-size: 30px;
+}
+
+h3 {
+  padding-left: 20px;
+  color: #a44769;
+
+}
+
+.divider {
+  border: none;
+  height: 2px;
+  background-color: #7b6d6d15;
+  margin: 0;
+}
+
+.value {
+  color: #7f4a38;
+  font-weight: bold;
+}
+
+.list li::marker {
+  color: #7f4a38;
+  font-weight: bold;
+}
+
+.list li {
+  padding-left: 10px;
+  padding-bottom: 10px;
+}
+
+.sub {
+  padding-left: 20px;
+}
+
+.nutrition td {
+  padding-left: 35px;
+}
+
+.ingredients {
+  margin-top: 0px;
+}
+
+.separator {
+  border: none;
+  height: 2px;
+  background-color: #7b6d6d15;
+
+}
